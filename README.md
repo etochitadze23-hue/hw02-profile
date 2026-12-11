@@ -1,4 +1,4 @@
-"""
+```
 === Profile Card ===
 Hi, I am Etiko.
 I am 21 years old and I live in Kutaisi.
@@ -9,4 +9,4 @@ Is student: true
 firstName: string
 age: number
 isStudent: boolean
-"""
+```
